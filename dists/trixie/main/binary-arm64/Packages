@@ -63,6 +63,23 @@ Description: base do cvglOS - zero anúncios no navegador
  Firefox como navegador padrão com uBlock Origin ativado; Firefox e Chromium
  sem conteúdo patrocinado, promoções e telemetria.
 
+Package: cvglos-base
+Version: 1.3.0
+Architecture: all
+Maintainer: CVGL IT. AI. <noreply@cvgl.com.br>
+Depends: firefox-esr, firefox-esr-l10n-pt-br, webext-ublock-origin-firefox, ntfs-3g, fdisk, gdisk, libhivex-bin
+Recommends: efibootmgr
+Filename: pool/main/cvglos-base_1.3.0_all.deb
+Size: 2122856
+MD5sum: bc97ba15f9a454e16b570cefeca917a2
+SHA1: 1ede5a5fccaa8698e3a39c7bdaaa8f4af5c12da5
+SHA256: c7e3f4a2cdec7cac65f0125a4d8cfae273d95242005b6490342f42d81310cfbb
+Section: admin
+Priority: optional
+Description: base do cvglOS - zero anúncios no navegador
+ Firefox como navegador padrão com uBlock Origin ativado; Firefox e Chromium
+ sem conteúdo patrocinado, promoções e telemetria.
+
 Package: cvglos-catalog
 Version: 2026111501
 Architecture: all
@@ -211,6 +228,23 @@ Size: 4300
 MD5sum: 3072c68195a991cb1611578d5ae23c5e
 SHA1: 3cb2377a1635aaa32f111167cff8dbedfbf1aa63
 SHA256: 730a1595174d7bc91d91682b332883c97092fdbb364c517ea3fd02a1d984eea0
+Section: admin
+Priority: optional
+Homepage: https://github.com/carlosllimma/cvglOS
+Description: cvglOS - apps da casa e canal de atualizações
+ Define o que todo cvglOS tem (IA CVGL, Guardião CVGL, navegador sem anúncios)
+ e o repositório assinado de onde vêm as atualizações do sistema.
+
+Package: cvglos-sistema
+Version: 0.3.3
+Architecture: all
+Maintainer: CVGL IT. AI. <noreply@cvgl.com.br>
+Depends: cvglos-base (>= 1.3.0), cvglos-guardiao (>= 1.0.3), cvglos-office (>= 1.0.0), cvglos-studio (>= 1.0.0), cvglos-foto (>= 1.0.0), cvglos-vetor (>= 1.0.1), cvglos-catalog (>= 2026111501), cvglos-iacvgl (>= 1.0.3)
+Filename: pool/main/cvglos-sistema_0.3.3_all.deb
+Size: 4948
+MD5sum: 1d48d111d5ca08f39ab48753984e9e74
+SHA1: e97794930c62eaf3ee4a6a1916147c26c602c3ef
+SHA256: f488554f98a576f51439d1207201e8f2134034e5b25fe7d607b7870d95fd2f04
 Section: admin
 Priority: optional
 Homepage: https://github.com/carlosllimma/cvglOS

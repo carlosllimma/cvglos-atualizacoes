@@ -57,3 +57,24 @@ Notes:
  - O cvglOS aparece com o próprio nome no menu de inicialização do computador (UEFI).
  - O menu do pendrive de instalação segue o mesmo desenho.
 
+Package: lordos
+Version: 0.8.8.8+cvgl0.3.3
+Notes:
+ - **Meus Documentos na nuvem:** em Configurações > Nuvem, entre com o Google Drive ou o OneDrive (ou use uma conta
+   que já esteja no computador) e escolha numa lista o tamanho da pasta: 250 GB, 500 GB, 1, 2, 3, 4 ou 5 TB. A
+   partir daí, o que você salvar em Documentos sobe sozinho. No computador o arquivo fica só enquanto você usa; um
+   dia depois do último uso a cópia local sai, e ele continua aparecendo no Arquivos, pronto para abrir de novo.
+   Imagens, Vídeos, Músicas e Downloads também podem ir, se você marcar.
+ - Ao abrir Documentos sem conta de nuvem, o sistema convida você a entrar.
+ - **Terabox:** o Terabox não oferece acesso oficial para programas, então ele não pode ser a pasta de Documentos.
+   Em Configurações > Nuvem há os botões para entrar e para criar a conta no site dele.
+ - **Instalação enxuta:** o "Abrir espaço" do instalador agora sugere 20 GB para o cvglOS, só para rodar o sistema;
+   os seus arquivos vão para a nuvem.
+ - **Abrir espaço também em outro Linux:** além das unidades do Windows, o instalador reduz partições Linux (ext4)
+   sem apagar nada.
+ - **Novo app Inicialização:** escolha se a tela de abertura aparece ao ligar, qual sistema fica em destaque e
+   quanto tempo ela espera (5, 10, 30 segundos ou até você escolher).
+ - A tela de abertura se ajusta sozinha quando você troca de monitor ou de resolução.
+ - Instalação automática (arquivo de respostas) também sabe abrir espaço ao lado do Windows, sem apagar.
+ - IA CVGL 1.0.3: mesmo app, agora com pacote reproduzível (o mesmo código gera sempre o mesmo arquivo).
+
