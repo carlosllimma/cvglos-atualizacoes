@@ -43,3 +43,17 @@ Notes:
    simples de manter e continuam assinadas pela CVGL IT. AI.
  - Traz tudo da 0.3.0: cvglOffice (Texto e PDF), CVGL Studio, CVGL Foto, CVGL Vetor, Jogos CVGL e o conversor.
 
+Package: lordos
+Version: 0.8.8.8+cvgl0.3.2
+Notes:
+ - **Tela de abertura nova:** em computadores com mais de um sistema, ao ligar aparece a pergunta "Qual sistema
+   você quer usar?", com um bloco grande para cada sistema instalado (cvglOS, Windows ou outro). Escolha com as
+   setas do teclado e aperte Enter. Sem escolha, o último sistema usado abre em 10 segundos.
+ - **Instalar sem apagar o disco:** o instalador ganhou a opção "Abrir espaço". Ele mostra as unidades do Windows
+   (C:, D:, E:...), quanto cada uma pode ceder, e reduz a unidade escolhida sem tocar nos arquivos. O cvglOS fica
+   com uma partição só dele no espaço aberto, e o Windows continua funcionando.
+ - Quando o disco tem Windows, o instalador já sugere instalar ao lado; apagar o disco inteiro passa a ser uma
+   escolha que você precisa fazer de propósito.
+ - O cvglOS aparece com o próprio nome no menu de inicialização do computador (UEFI).
+ - O menu do pendrive de instalação segue o mesmo desenho.
+
