@@ -303,6 +303,23 @@ Description: cvglOS - apps da casa e canal de atualizações
  Define o que todo cvglOS tem (IA CVGL, Guardião CVGL, navegador sem anúncios)
  e o repositório assinado de onde vêm as atualizações do sistema.
 
+Package: cvglos-sistema
+Version: 0.3.7
+Architecture: all
+Maintainer: CVGL IT. AI. <noreply@cvgl.com.br>
+Depends: cvglos-base (>= 1.3.0), cvglos-guardiao (>= 1.0.3), cvglos-office (>= 1.0.0), cvglos-studio (>= 1.0.0), cvglos-foto (>= 1.0.0), cvglos-vetor (>= 1.0.1), cvglos-catalog (>= 2026111501), cvglos-iacvgl (>= 1.1.0)
+Filename: pool/main/cvglos-sistema_0.3.7_all.deb
+Size: 5872
+MD5sum: f3537b93fe5d21cc050b8aae4161f574
+SHA1: cfae9211607a285e4a0867efd32489fb9585fd5f
+SHA256: 3f2c524fc72128c56dbe0573e42c4c290e11c4d0826cb962c17e52137d88a370
+Section: admin
+Priority: optional
+Homepage: https://github.com/carlosllimma/cvglOS
+Description: cvglOS - apps da casa e canal de atualizações
+ Define o que todo cvglOS tem (IA CVGL, Guardião CVGL, navegador sem anúncios)
+ e o repositório assinado de onde vêm as atualizações do sistema.
+
 Package: lordos-hwdata
 Version: 2026.11.06
 Architecture: all
