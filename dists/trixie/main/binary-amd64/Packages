@@ -183,6 +183,23 @@ Description: IA CVGL - assistente de IA nativo do cvglOS
  Assistente com IA CVGL, Ollama e llama.cpp em ordem de qualidade, com
  fallback automático, chave no cofre do sistema e modo JEV Decisor.
 
+Package: cvglos-iacvgl
+Version: 1.0.5
+Architecture: amd64
+Maintainer: CVGL IT. AI. <noreply@cvgl.com.br>
+Enhances: lordos
+Filename: pool/main/cvglos-iacvgl_1.0.5_amd64.deb
+Size: 2150284
+MD5sum: 5e34d8e13ca7c27cd138491426036b28
+SHA1: e51582d69ec02c7a2268b583b370465811c50152
+SHA256: 46804a0b4adb59d9e0c95ac1cfbc0eb1cac3da7271aa97ba424464a18b25657a
+Section: utils
+Priority: optional
+Homepage: https://ia.cvgl.com.br
+Description: IA CVGL - assistente de IA nativo do cvglOS
+ Assistente com IA CVGL, Ollama e llama.cpp em ordem de qualidade, com
+ fallback automático, chave no cofre do sistema e modo JEV Decisor.
+
 Package: cvglos-jogos
 Version: 1.0.0
 Architecture: all
@@ -375,6 +392,23 @@ Description: cvglOS - apps da casa e canal de atualizações
  Define o que todo cvglOS tem (IA CVGL, Guardião CVGL, navegador sem anúncios)
  e o repositório assinado de onde vêm as atualizações do sistema.
 
+Package: cvglos-sistema
+Version: 0.3.6
+Architecture: all
+Maintainer: CVGL IT. AI. <noreply@cvgl.com.br>
+Depends: cvglos-base (>= 1.3.0), cvglos-guardiao (>= 1.0.3), cvglos-office (>= 1.0.0), cvglos-studio (>= 1.0.0), cvglos-foto (>= 1.0.0), cvglos-vetor (>= 1.0.1), cvglos-catalog (>= 2026111501), cvglos-iacvgl (>= 1.0.5)
+Filename: pool/main/cvglos-sistema_0.3.6_all.deb
+Size: 5644
+MD5sum: 89d68ea64d3a927879810e37927f3b1b
+SHA1: 289485054ab16bf8f643b79a4a6d2e0b977d0a41
+SHA256: 283a6789c3dde255247f097e5d8b23066c1c0147dd404f30956b06cca1ae5a0f
+Section: admin
+Priority: optional
+Homepage: https://github.com/carlosllimma/cvglOS
+Description: cvglOS - apps da casa e canal de atualizações
+ Define o que todo cvglOS tem (IA CVGL, Guardião CVGL, navegador sem anúncios)
+ e o repositório assinado de onde vêm as atualizações do sistema.
+
 Package: cvglos-studio
 Version: 1.0.0
 Architecture: amd64
@@ -431,28 +465,6 @@ Homepage: https://ia.cvgl.com.br
 Description: CVGL Vetor - ilustração vetorial do cvglOS
  Ilustração vetorial com camadas, curvas, texto e SVG, em português, sem
  anúncios e sem conta.
-
-Package: lordos
-Version: 0.8.8.8+cvgl0.3.0
-Architecture: amd64
-Protected: yes
-Maintainer: CVGL IT. AI. <noreply@cvgl.com.br>
-Installed-Size: 158660
-Depends: libc6 (>= 2.38), libwayland-server0 (>= 1.22), libwayland-client0 (>= 1.22), libxkbcommon0 (>= 1.5), libcrypt1, libssl3t64 | libssl3, ca-certificates, passwd, procps, xkb-data, libfreerdp3-3, libfreerdp-client3-3, libwinpr3-3, fuse3, openssh-client, openssl, polkitd, pkexec, cvglos-sistema (>= 0.3.0), lordos-hwdata (>= 2026.10.27), lordos-rclone (>= 1.75.2), libgbm1, libegl1, libgles2, libwayland-egl1, libpoppler-glib8t64, libarchive13t64, libcairo2, libfreetype6, libfontconfig1, poppler-data, libtesseract5, tesseract-ocr-eng, libvulkan1, libgomp1, libstdc++6, libavcodec61, libavformat61, libavutil59, libswscale8, libswresample5, libva2, libva-drm2, libpipewire-0.3-0t64, libsrtp2-1, libusrsctp2, intel-microcode, amd64-microcode
-Recommends: pipewire-pulse, wireplumber, logrotate, wpasupplicant, openvpn, fonts-noto-core, fonts-noto-color-emoji, fonts-dejavu-core, locales, tzdata, sudo, cups, cups-client, avahi-daemon, libnss-mdns, mesa-va-drivers, bluez, libspa-0.2-bluetooth, power-profiles-daemon, systemd-timesyncd, shared-mime-info, gsettings-desktop-schemas, xwayland, pci.ids, usb.ids, curl, wget, rsync, screen, htop, vim, mc, tcpdump, net-tools, fdisk, rfkill, jq, whiptail, zstd, tesseract-ocr-spa, tesseract-ocr-por, tesseract-ocr-fra, tesseract-ocr-ita
-Filename: pool/main/lordos_0.8.8.8+cvgl0.3.0_amd64.deb
-Size: 38229192
-MD5sum: 86bf8ab3c9866c54f71bcf6bc965a9e5
-SHA1: af662db4160edecfb75252268f96829355931d75
-SHA256: 58d96444b44f5e043a567b05233fdddc321b0477b25c1aef61f8d3830c0fe0b3
-Section: x11
-Priority: optional
-Homepage: https://github.com/carlosllimma/cvglOS
-Description: cvglOS - sistema operacional da CVGL IT. AI.
- Ambiente de trabalho do cvglOS sobre Debian 13: servidor gráfico e
- compositor Wayland próprios em C e a interface em React no motor próprio.
- Inclui os apps nativos, os temas, a tela de login e o serviço que inicia
- o sistema no tty1. A área de trabalho remota vem desligada.
 
 Package: lordos
 Version: 0.8.8.8+cvgl0.3.1
@@ -555,6 +567,28 @@ Size: 38425772
 MD5sum: 77138b6c6e4c6e830cfd73543c24f3b3
 SHA1: f2c0102218531a7eb19732e6ca53db7c3ee4cb93
 SHA256: 59a48bff7601a026e25e7c227ad9933610d2905c9485daabeffe51bb41fefcf7
+Section: x11
+Priority: optional
+Homepage: https://github.com/carlosllimma/cvglOS
+Description: cvglOS - sistema operacional da CVGL IT. AI.
+ Ambiente de trabalho do cvglOS sobre Debian 13: servidor gráfico e
+ compositor Wayland próprios em C e a interface em React no motor próprio.
+ Inclui os apps nativos, os temas, a tela de login e o serviço que inicia
+ o sistema no tty1. A área de trabalho remota vem desligada.
+
+Package: lordos
+Version: 0.8.8.8+cvgl0.3.6
+Architecture: amd64
+Protected: yes
+Maintainer: CVGL IT. AI. <noreply@cvgl.com.br>
+Installed-Size: 159248
+Depends: libc6 (>= 2.38), libwayland-server0 (>= 1.22), libwayland-client0 (>= 1.22), libxkbcommon0 (>= 1.5), libcrypt1, libssl3t64 | libssl3, ca-certificates, passwd, procps, xkb-data, libfreerdp3-3, libfreerdp-client3-3, libwinpr3-3, fuse3, openssh-client, openssl, polkitd, pkexec, cvglos-sistema (>= 0.3.6), lordos-hwdata (>= 2026.10.27), lordos-rclone (>= 1.75.2), libgbm1, libegl1, libgles2, libwayland-egl1, libpoppler-glib8t64, libarchive13t64, libcairo2, libfreetype6, libfontconfig1, poppler-data, libtesseract5, tesseract-ocr-eng, libvulkan1, libgomp1, libstdc++6, libavcodec61, libavformat61, libavutil59, libswscale8, libswresample5, libva2, libva-drm2, libpipewire-0.3-0t64, libsrtp2-1, libusrsctp2, intel-microcode, amd64-microcode
+Recommends: pipewire-pulse, wireplumber, logrotate, wpasupplicant, openvpn, fonts-noto-core, fonts-noto-color-emoji, fonts-dejavu-core, locales, tzdata, sudo, cups, cups-client, avahi-daemon, libnss-mdns, mesa-va-drivers, bluez, libspa-0.2-bluetooth, power-profiles-daemon, systemd-timesyncd, shared-mime-info, gsettings-desktop-schemas, xwayland, pci.ids, usb.ids, curl, wget, rsync, screen, htop, vim, mc, tcpdump, net-tools, fdisk, rfkill, jq, whiptail, zstd, tesseract-ocr-spa, tesseract-ocr-por, tesseract-ocr-fra, tesseract-ocr-ita
+Filename: pool/main/lordos_0.8.8.8+cvgl0.3.6_amd64.deb
+Size: 38435152
+MD5sum: 503f939a30442ce7ac042fa82501c4f0
+SHA1: 996e8e9c59e234ee7f2ff1eca1b56e879bb9cfe8
+SHA256: 07d5de86cc653f67426ac736ef2ca95eaa50207d3a0f3b46fc53157c690a0f09
 Section: x11
 Priority: optional
 Homepage: https://github.com/carlosllimma/cvglOS

@@ -1,19 +1,4 @@
 Package: lordos
-Version: 0.8.8.8+cvgl0.3.0
-Notes:
- - **cvglOffice:** chegam o **cvglOffice Texto** (escreva e formate documentos, abra e salve arquivos do Word
-   .docx, ODT, RTF e PDF, com revisão, comentários, sumário e mala direta) e o **cvglOffice PDF** (leia, anote,
-   assine, preencha formulários, organize páginas e proteja PDFs). Tudo em português, sem conta e sem anúncios.
-   Documentos do Word passam a abrir no cvglOffice Texto.
- - **CVGL Studio:** estúdio de áudio para gravar, editar e mixar áudio e MIDI, com faixas, plugins e automação.
- - **CVGL Foto:** editor de imagens com camadas, máscaras, texto e arquivos PSD.
- - **CVGL Vetor:** ilustração vetorial para logotipos, ícones e desenhos, com SVG.
- - **Jogos CVGL:** a Loja destaca uma coleção de oito jogos livres que se instala num clique (opcional).
- - **Conversor:** o comando `cvgl-converter entrada saída` converte documentos e imagens sem abrir janela
-   (por exemplo, .docx para PDF).
- - Os novos apps ficam em Aplicativos e são atualizados pela Loja, como o resto do sistema.
-
-Package: lordos
 Version: 0.8.8.8+cvgl0.3.1
 Notes:
  - As atualizações passam a vir de um endereço que não depende de configuração extra no servidor: ficam mais
@@ -70,4 +55,12 @@ Notes:
  - IA CVGL: as conversas e a lista de provedores agora ficam guardadas ao fechar o app (antes se perdiam).
  - Busca do sistema: "Perguntar à IA CVGL" agora abre o app já com a pergunta (antes o app abria vazio).
  - Arquivos: em um arquivo de texto, o menu ganha "Resumir com a IA CVGL" (com o app IA CVGL instalado). O começo do arquivo vai para o motor que você escolheu no app; nada é enviado sem o seu clique.
+
+Package: lordos
+Version: 0.8.8.8+cvgl0.3.6
+Notes:
+ - IA CVGL: a sua pergunta com várias linhas (por exemplo, ao resumir um arquivo) agora aparece inteira no balão, uma linha embaixo da outra.
+ - IA CVGL: uma conversa apagada sai de verdade do computador (antes sobrava um arquivo vazio na pasta do app).
+ - Busca do sistema e "Resumir com a IA CVGL": a pergunta chega mesmo quando o app demora a abrir (computador mais lento ou primeira abertura); a espera passou de 10 segundos para 1 minuto.
+ - Qualidade: cada imagem de instalação só é publicada depois de uma pergunta feita pela busca chegar ao app IA CVGL e terminar em resposta ou aviso.
 
