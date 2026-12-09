@@ -4,63 +4,63 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: trixie
 Components: main
-Date: Sat, 05 Dec 2026 08:01:42 +0000
+Date: Wed, 09 Dec 2026 16:46:51 +0000
 Description: Atualizações do cvglOS (CVGL IT. AI.)
 Label: cvglOS
 Origin: cvglOS
 Suite: trixie
 MD5Sum:
- 28f53281ae983b5e12109c10cdcf1aa6             5073 Release
- 23ca79fd2d9bc0927de89bdfeb60967f            35206 main/binary-amd64/Packages
- ff47794daee4526244ad0349b5a237f3             7472 main/binary-amd64/Packages.gz
- 97ec3a0adc89b0c94b0aac4afa79df97             6804 main/binary-amd64/Packages.xz
- de33ed7b56850bd4e4393a6291c24194            15017 main/binary-arm64/Packages
- 50d45ee1265186bc16d464e5b7ccbcde             3791 main/binary-arm64/Packages.gz
- 6c215966e9c65c2130114367392d15ad             3580 main/binary-arm64/Packages.xz
+ 6700eb8bdbc39d92d269603f1c99932c             5073 Release
+ 6cda0d8e07a24e3337ca096b9c24c8bb            36695 main/binary-amd64/Packages
+ 15ee65f22a1b3699c9e220bd2ef27ce7             7820 main/binary-amd64/Packages.gz
+ 59cbb7ff60bfe1c4c55ecddb7e36791a             7120 main/binary-amd64/Packages.xz
+ 84f4dd8407a284452195e3476d39f32a            16506 main/binary-arm64/Packages
+ 6fad9866e5f8c771ed32174a311ca780             4152 main/binary-arm64/Packages.gz
+ 99d83aa27d71e92a774ed50239c2dac3             3904 main/binary-arm64/Packages.xz
  a27ec7f30affb59f8b3c8b1354e9236a            65155 main/featured/Banner
  04cf0303ab70a4cab34a0f55a146fa60              455 main/featured/Featured
- e47acd86646194f308603762edd9e6dc             5417 main/notes/ReleaseNotes
- 3f74c857373b74af5917f5a66c03edcf             2388 main/notes/ReleaseNotes.xz
+ 6409638721abab858fc4116a6e54bb30             5048 main/notes/ReleaseNotes
+ e7cd0f448e060996930e95663d2bf01d             2284 main/notes/ReleaseNotes.xz
 SHA1:
- 0f12a4250bd8eedcceb70a407f585f960c30c167             5073 Release
- 5717648f702c0c99f54e72b7322b882107ef867d            35206 main/binary-amd64/Packages
- 947aa3bef99b8843ac8c0e90538302bf927f855a             7472 main/binary-amd64/Packages.gz
- 758676c08763427de9de16334739abbda1302245             6804 main/binary-amd64/Packages.xz
- 2f1d853f5b5718f279694ed655af24611bfb3827            15017 main/binary-arm64/Packages
- de197ad0bcc4cdf6a5ba1782562614e403d29621             3791 main/binary-arm64/Packages.gz
- 9c206fe1b66551d92923d508ec1feaf0dcd6e668             3580 main/binary-arm64/Packages.xz
+ e22aab9ebaac354f05c9449f63e997c91e819f0b             5073 Release
+ b56cf79534b15ad7ea7bc9da2b869cbcef0155e5            36695 main/binary-amd64/Packages
+ a65490fc10ecab386f8baa7012b080859ad5a906             7820 main/binary-amd64/Packages.gz
+ f19587d2e9efbb8627bff46914c0772a400070b2             7120 main/binary-amd64/Packages.xz
+ 6d55b4b0b0c2d312b1eb514787b9b020bfd93482            16506 main/binary-arm64/Packages
+ 2fec6b6fd9201f082114586d6884247cdc858cdc             4152 main/binary-arm64/Packages.gz
+ ae03b5820235ed46e26be702ba5e0ae9ddce2a4e             3904 main/binary-arm64/Packages.xz
  171539483a271746f19e4c2fe5bcb44e0158346f            65155 main/featured/Banner
  eb804c93b5add3d2cffd20e999079c7d858805b2              455 main/featured/Featured
- 18eca336c2d646f7f83ec572b289bee7bc45b4c7             5417 main/notes/ReleaseNotes
- 08ccc9b95a4a6bf0349091cf14d0c94f5448ec20             2388 main/notes/ReleaseNotes.xz
+ f2c4ed9ae99ae3cf4573700b7515fe53be257fdc             5048 main/notes/ReleaseNotes
+ 34f53e6bec3a84e6145de65b4cdd5d2cc270ae12             2284 main/notes/ReleaseNotes.xz
 SHA256:
- d3bb04dcc2876dcf528cd9ca8e6577d1c424e6f4be74a05d5e89c01526ba56fa             5073 Release
- 5fe6e09440d98f02f4a2bf11f2edccfcd3024602f888be4799a571fb89bb52a0            35206 main/binary-amd64/Packages
- a0d9079a214a315e02de74a3dca05427729ad9f94a098ba2363e992fe33b626d             7472 main/binary-amd64/Packages.gz
- ecca275ed4cfae1f6b54289c81ad45d23bdf7fe38662a01f166bbe2ea7a1f7d1             6804 main/binary-amd64/Packages.xz
- 7115b01df89b40db97dae275a80fd3f623810917e905baff32ecd080ceca4b1a            15017 main/binary-arm64/Packages
- d5c3fc0276f89a6e19ba09bb91fd31321d15bf8aa4981855f852c9ba36fa90ff             3791 main/binary-arm64/Packages.gz
- cd865c367cf7c9d56cfbcd34985161a5fab51f05f0980ee13cfa90d8aaa3c3eb             3580 main/binary-arm64/Packages.xz
+ 7d05e618dbcea6391cc8e811e37ab255f9b2127012a5edb54eaac3da96989ffb             5073 Release
+ 1feb9c3637936226f9ae3ba280e935b3c68d8e113084e9bb4fef438f9270df78            36695 main/binary-amd64/Packages
+ ee092354c967bb4dcaacd9e841142c9e1b70bee556ab94fcebbaf191128331f8             7820 main/binary-amd64/Packages.gz
+ 6e2b244dddab95e01e23c50b9f213a19fefc56b55ae77d435cfe66f0a6d3288d             7120 main/binary-amd64/Packages.xz
+ baa2cd2469cb08d67a29e7d5578b9d143f8e911e3e76cdc39fbf8a18ac3b6ae3            16506 main/binary-arm64/Packages
+ bb2139d1929aa12681e2bd01dfbbce4014df78c08db86c815203c9bc2d5d7eff             4152 main/binary-arm64/Packages.gz
+ acc068e204202cb989900bc250a8045d698e1cfda592a4b8827458c14e765fbf             3904 main/binary-arm64/Packages.xz
  d5843fd0e488321d8b4bc47f3009b6826acb684bdce6b319ddb19f7997eeaa1b            65155 main/featured/Banner
  a00cc88d59831e5436f87aa2707cfb8fb9973cd6130d38e4ed111363d62a6fd2              455 main/featured/Featured
- 94e523db9bc1e71894b852b41acb813061fba2155303eb204203058261829776             5417 main/notes/ReleaseNotes
- 31cc4b75a265ce63d7278295eae169919f76888cc284d1ed187945b375a14097             2388 main/notes/ReleaseNotes.xz
+ 7b98d525c686e6c2fb88c7ec90985599ce80276604a4b21f45c709ae1dbd9f22             5048 main/notes/ReleaseNotes
+ a782b1588b70af51659db989b88078cabd7531417d086d6596ba17d59c2a06ce             2284 main/notes/ReleaseNotes.xz
 SHA512:
- 4adc0b6eff80c19ea8b862fa23ad78f983ade50757040c6640a3f8c0154b624757b10828d73c1956c83b5e950fb5f2720a3204f8892b076d2a0264697eeae087             5073 Release
- ac5adfd78bb041234fdaba7fae256f8db20aeb67a436a2edadf8ede6f4ea21379689e7ffc85bb8dbb3f360798f9ffa55c006ce902c915dc66fe8f6229af75dd9            35206 main/binary-amd64/Packages
- 72cee1045dcfd2ffa922940a364c382b2190be5468786fe2f193b44c1598270f0ea09d935cc4e6d37c8d44850c0c5c16c9ff48ae5c8d8bc4e84e09c919df7548             7472 main/binary-amd64/Packages.gz
- af4b8815c75ce2bc2ac76f81b5aa22c330f399d01fda4b85034b8fd96c81c021ea16958a368ae6dae0222dd4be93ad20318bee1bdda0170ebdf9a63196238315             6804 main/binary-amd64/Packages.xz
- 1afb1b991c98e7842ebeed77ce299cf10ca09df80870840d6f62f9b5d4771f44ef2a75bdefd43e248d8157fb753855b61473ee7b334320a0dbfcdc4ed93527e9            15017 main/binary-arm64/Packages
- 7ffc31b33df90565adf80ddaf7620eb3846f1f00f6d3ed6009658f046d27e3e9e70838cf739d4695770769be6328ad99cfeca23902a65c3e6d05bdeee1641749             3791 main/binary-arm64/Packages.gz
- b7f2f5aa926cd1741b75c2bebd7afdd5ec4f5868979739840a3758345610d1090d538da6d40948351d8f8c9e687dd6c5e29169a135518a6b91946d3a2d4377fa             3580 main/binary-arm64/Packages.xz
+ 8016e858d82851fa1c6c8b4304c54ff87748b1132d6a7708425497790f647568fb254a660e09e6d9d8c360158737f471a3bbefe8dfdc396a695bf2bff0bc0b43             5073 Release
+ 7bf33d85a402726fc348096e488213acc2ecffac069a8048f0f69d9d174ca93cf0e261e180659d6656e39d7a96ae6d46d2f75e1c27bbb9658e5467b13cc79dd9            36695 main/binary-amd64/Packages
+ 660c5ef429c049bdc24dec88a99b2b66a1f4e0477de5aa11088246f092070cf31cf83470060ddf3c22a83df5129fc4c7f303db675292100cdde18f4bcea119f7             7820 main/binary-amd64/Packages.gz
+ b04e177c0e88dd7fc9d5d1bed7025470f4e1c8ad4d82df1901a12b2fa251433b8990d08af85fa731e245bce5ae98d39e588330b773d90dce1306e738d70d23ab             7120 main/binary-amd64/Packages.xz
+ 7fa8c878a141daf8bac9715ce1d15edb6dbf825fddeef4dcc72a288cdbafa4e989db3282f0504bbe6c9ce5cd1f2872e5a91d3c3b738cb25fcc492d46425b1bd8            16506 main/binary-arm64/Packages
+ c34bdebecade69946cbac2f97d8f369aa0779b7d377e30405b262eb03d34f4ebc84e3f2e9d6b20208ea14cdef1852aa6b1b12b75e3e274fd62e7fade363ad6a6             4152 main/binary-arm64/Packages.gz
+ c8699ba195b9a553dc18dca0fa3dc61a1e90a256444681cc60258ccd198eba9328945f1d64fe395dcc93287fda9e9205e38a22623b7898c2c36f45b0cabd03e6             3904 main/binary-arm64/Packages.xz
  36a25038f15e58582915feb9867ab3ee9f3fcd1633b9eeb674c1fa1ab1531b2b56ed7bc21ff0faff872cdf6e94fc58f28d900269959d6c72d51ce5ec10ffba98            65155 main/featured/Banner
  41fd7fe7fc26c15f127801f6db51f68e368d71cd944c91f6a3eb39f07c9608f780484b4b785c2267f4dfd54b560228fb0ac5347d38903da8f9ade5480809de6e              455 main/featured/Featured
- 62e1e7bf64792e030f784ebea5b9c380de8c7dc5867bfdccf2d3a3ea3745256e0a09513653e733a3367dbf29d5f92f5b8787f561f43de0693db0c4a49c08a5c2             5417 main/notes/ReleaseNotes
- a3344ba90f093ff6105d79c75b4343844695dc33982aca62a5ad904ae46fc13190d745113a156b74b4d79b98d525aeb44e6237cee069f1b7c75a1c399a49b2cb             2388 main/notes/ReleaseNotes.xz
+ d7d4d85439ec987f3b758d990809a09190d3cd62fe621bb6bf96ef31edf817179f6b1ad27d2e59b952f700e3eb7b529b35827644bc42a7eebeba1208180720fa             5048 main/notes/ReleaseNotes
+ 7cd757becf358f048d62b68418a59437d425443c8a09523160034bb6c78054d3bc1631cbccff19ddeed03deb1e6a55222d9070951c0aa97acb890ad046faee6b             2284 main/notes/ReleaseNotes.xz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTiWUcOhwXALlnAizhZ8HiwG4JvKgUCaxPE5gAKCRBZ8HiwG4Jv
-KsHPAP9nui0gXPq/UZmOap65DSqOeUhLLj7mujVqW1N5EjuMFwEApHeNU0DOf/MV
-dpAOHKVzs+JDC6MuLWE7+WBLEuO/6Qg=
-=2e27
+iHUEARYKAB0WIQTiWUcOhwXALlnAizhZ8HiwG4JvKgUCaxmF+wAKCRBZ8HiwG4Jv
+Kou4AQCsBgxtLdm7/7Xu0+YNzF2UhQ15ZkxDMIwnU/n0fvCCBAEAwcn/pc4y5Sob
+1f5jx3BiDrWInNH/xh1+vCUZcvJqGgA=
+=RP10
 -----END PGP SIGNATURE-----

@@ -96,6 +96,23 @@ Description: catálogo assinado do cvglOS (autores verificados)
  Lista a chave da CVGL IT. AI. como autor verificado e as revogações,
  assinado com a chave oficial do cvglOS.
 
+Package: cvglos-cftv
+Version: 1.0.0
+Architecture: all
+Maintainer: CVGL IT. AI. <noreply@cvgl.com.br>
+Depends: mpv, coreutils, findutils, procps
+Filename: pool/main/cvglos-cftv_1.0.0_all.deb
+Size: 4700
+MD5sum: 92397f19c26c8612a15e490669e06909
+SHA1: 53352a009760d0017e497f27995a21d2c899f54a
+SHA256: f370f4d704a605045168907d9c32675553d4fbd0ed58964e64642cae6728b402
+Section: video
+Priority: optional
+Homepage: https://ia.cvgl.com.br
+Description: CFTV CVGL - componente de vídeo
+ Abre a imagem ao vivo, o mosaico e a gravação das câmeras cadastradas no
+ app CFTV CVGL. As imagens vão direto da câmera para este computador.
+
 Package: cvglos-guardiao
 Version: 1.0.3
 Architecture: all
@@ -313,6 +330,23 @@ Size: 5872
 MD5sum: f3537b93fe5d21cc050b8aae4161f574
 SHA1: cfae9211607a285e4a0867efd32489fb9585fd5f
 SHA256: 3f2c524fc72128c56dbe0573e42c4c290e11c4d0826cb962c17e52137d88a370
+Section: admin
+Priority: optional
+Homepage: https://github.com/carlosllimma/cvglOS
+Description: cvglOS - apps da casa e canal de atualizações
+ Define o que todo cvglOS tem (IA CVGL, Guardião CVGL, navegador sem anúncios)
+ e o repositório assinado de onde vêm as atualizações do sistema.
+
+Package: cvglos-sistema
+Version: 0.3.8
+Architecture: all
+Maintainer: CVGL IT. AI. <noreply@cvgl.com.br>
+Depends: cvglos-base (>= 1.3.0), cvglos-guardiao (>= 1.0.3), cvglos-cftv (>= 1.0.0), cvglos-office (>= 1.0.0), cvglos-studio (>= 1.0.0), cvglos-foto (>= 1.0.0), cvglos-vetor (>= 1.0.1), cvglos-catalog (>= 2026111501), cvglos-iacvgl (>= 1.1.0)
+Filename: pool/main/cvglos-sistema_0.3.8_all.deb
+Size: 6084
+MD5sum: 377da35b0411738b48a732ae7a3eec55
+SHA1: c72c996b4525b133663bc69da8b63a357aae31b9
+SHA256: bfffc2a3039384242a3f1119225325c6de435f3dcbb9432ded18256a545efad3
 Section: admin
 Priority: optional
 Homepage: https://github.com/carlosllimma/cvglOS
