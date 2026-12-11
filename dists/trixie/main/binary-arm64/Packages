@@ -132,6 +132,25 @@ Description: Claude Code oficial no cvglOS, sempre na última versão
  cada 6 horas. O binário vem direto da Anthropic, nunca de terceiros; a chave é
  conferida pela impressão digital antes de cada uso.
 
+Package: cvglos-claude-code
+Version: 1.1.0
+Architecture: all
+Maintainer: CVGL IT. AI. <noreply@cvgl.com.br>
+Depends: apt, gnupg, ca-certificates, systemd, curl
+Filename: pool/main/cvglos-claude-code_1.1.0_all.deb
+Size: 7568
+MD5sum: cf7a76b4813d4e664d28544e0344327d
+SHA1: 2bacc9d503a6df89ad38851e5ac14235d83d8f0d
+SHA256: d0ec1cc996d6c02c7523e27ba107177e2fcee8653406c4a8e39d8c8eacfc61ef
+Section: devel
+Priority: optional
+Homepage: https://code.claude.com/docs
+Description: Claude Code oficial no cvglOS, sempre na última versão
+ Configura o repositório apt oficial e assinado da Anthropic (canal latest) e um
+ serviço que instala o Claude Code na primeira conexão e o mantém atualizado a
+ cada 6 horas. O binário vem direto da Anthropic, nunca de terceiros; a chave é
+ conferida pela impressão digital antes de cada uso.
+
 Package: cvglos-guardiao
 Version: 1.0.3
 Architecture: all
@@ -142,6 +161,23 @@ Size: 6836
 MD5sum: 453dcd77c73615e67cb96504d3304613
 SHA1: 1c938e6eaf0b1c46dbf43f007aa164fa456699c6
 SHA256: c31f82c7b8b0753c2ef1f3e7b269a868674a2d4c0d99071ba123b2032ab56b24
+Section: admin
+Priority: optional
+Description: Guardião CVGL - segurança leve do cvglOS
+ Endurecimento do kernel (KSPP), sudo-rs (Rust, memória segura) no lugar do sudo,
+ AppArmor, verificação a cada 30 min e auditoria semanal (Lynis) em prioridade
+ mínima, sem processo residente. O estado aparece no app Guardião CVGL.
+
+Package: cvglos-guardiao
+Version: 1.0.4
+Architecture: all
+Maintainer: CVGL IT. AI. <noreply@cvgl.com.br>
+Depends: sudo-rs, lynis, apparmor, iproute2, systemd, util-linux
+Filename: pool/main/cvglos-guardiao_1.0.4_all.deb
+Size: 7256
+MD5sum: 1fca98ec997b278b7b53bd5bd704f0cf
+SHA1: 582fabc416c94f15c452b7413f45f54bd0afc1e2
+SHA256: 92bc7ada86d0aec031f9a80ac91f8f412f4a8a13417464d9e86f26800fd6734a
 Section: admin
 Priority: optional
 Description: Guardião CVGL - segurança leve do cvglOS
@@ -420,6 +456,23 @@ Size: 6904
 MD5sum: 8e11bce6b08cf029304c3847a7e4fefb
 SHA1: 085f3b01cac82e63c39709a7305b9a90aea7c44e
 SHA256: eb6ba92b49cff85b6e67dff39981a15864addb554b35aac13da15c4dff356788
+Section: admin
+Priority: optional
+Homepage: https://github.com/carlosllimma/cvglOS
+Description: cvglOS - apps da casa e canal de atualizações
+ Define o que todo cvglOS tem (IA CVGL, Guardião CVGL, navegador sem anúncios)
+ e o repositório assinado de onde vêm as atualizações do sistema.
+
+Package: cvglos-sistema
+Version: 0.4.1
+Architecture: all
+Maintainer: CVGL IT. AI. <noreply@cvgl.com.br>
+Depends: cvglos-base (>= 1.3.0), cvglos-guardiao (>= 1.0.4), cvglos-cftv (>= 1.0.0), cvglos-seguranca (>= 1.0.0), cvglos-claude-code (>= 1.1.0), cvglos-office (>= 1.0.0), cvglos-studio (>= 1.0.0), cvglos-foto (>= 1.0.0), cvglos-vetor (>= 1.0.1), cvglos-catalog (>= 2026111501), cvglos-iacvgl (>= 1.2.0)
+Filename: pool/main/cvglos-sistema_0.4.1_all.deb
+Size: 7176
+MD5sum: ac4f67390e753299acbe4641ae91b1d0
+SHA1: 4d996c05063eebc40f13c86ff53f15d9219c9e0b
+SHA256: 59aa21c58b28f910e0625129bf4f93d0486a6c85681dfcdaf8e9aac994b946e2
 Section: admin
 Priority: optional
 Homepage: https://github.com/carlosllimma/cvglOS

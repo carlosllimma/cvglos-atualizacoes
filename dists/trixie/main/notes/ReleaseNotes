@@ -1,15 +1,4 @@
 Package: lordos
-Version: 0.8.8.8+cvgl0.3.5
-Notes:
- - Meus Documentos na nuvem: no primeiro uso do computador, o cvglOS oferece a nuvem uma vez, com atalho para Configurações.
- - Servidor próprio: quem tem um Nextcloud ou outro servidor WebDAV (seu ou da empresa) adiciona a conta pelo cartão da Nuvem e a escolhe como pasta de Documentos.
- - Arquivo que está só na nuvem e é maior que o espaço livre do computador: o Arquivos avisa em vez de começar a baixar e falhar.
- - IA CVGL: correção do envio. Em versões anteriores a pergunta ficava em "Pensando..." e não chegava ao motor de rede; agora é enviada, e qualquer falha de envio termina com aviso em vez de espera sem fim.
- - IA CVGL: as conversas e a lista de provedores agora ficam guardadas ao fechar o app (antes se perdiam).
- - Busca do sistema: "Perguntar à IA CVGL" agora abre o app já com a pergunta (antes o app abria vazio).
- - Arquivos: em um arquivo de texto, o menu ganha "Resumir com a IA CVGL" (com o app IA CVGL instalado). O começo do arquivo vai para o motor que você escolheu no app; nada é enviado sem o seu clique.
-
-Package: lordos
 Version: 0.8.8.8+cvgl0.3.6
 Notes:
  - IA CVGL: a sua pergunta com várias linhas (por exemplo, ao resumir um arquivo) agora aparece inteira no balão, uma linha embaixo da outra.
@@ -47,4 +36,11 @@ Notes:
  - Chegou o **Claude Code**, o assistente de programação da Anthropic, já instalado em todo cvglOS: abra pelo menu de apps (Claude Code, abre no Terminal) ou digite `claude` no Terminal. Na primeira vez, entre com a sua conta Claude.
  - Ele vem sempre na versão mais nova: o sistema baixa direto do repositório oficial da Anthropic, confere a assinatura e verifica se saiu versão nova 2 minutos depois de ligar e a cada 6 horas, sem atrapalhar o uso.
  - Sem internet na primeira vez, nada se perde: o Claude Code é instalado assim que o computador se conectar.
+
+Package: lordos
+Version: 0.8.8.8+cvgl0.4.1
+Notes:
+ - O **Guardião CVGL** agora mostra o Claude Code: a versão instalada, o canal e se as atualizações automáticas estão funcionando. Se a chave do repositório da Anthropic for alterada, o Guardião avisa e nada é instalado.
+ - Dá para escolher o canal do Claude Code: "latest" (padrão, cada versão assim que sai) ou "stable" (cerca de uma semana atrás, sem as novidades mais recentes). No Terminal: `sudo /usr/lib/cvglos-claude-code/cvgl-claude-code --canal stable` (para voltar, `--canal latest`).
+ - Novo atalho **Claude Code (modelo local)**: usa um modelo do Ollama do próprio computador, de graça, sem conta e sem internet. Basta ter o Ollama ligado com um modelo baixado (por exemplo, `ollama pull qwen3-coder`). O Claude Code normal continua usando a sua conta Claude.
 
